@@ -1,8 +1,11 @@
 <h1 align="center">Hi, I'm Ndizey Yvan 👋</h1>
 
+<img width="5504" height="8256" alt="DSC_1155" src="https://github.com/user-attachments/assets/ea530733-e542-4d04-a1a1-2e5c88a74d09" />
+
 <p align="center">
-  Founder &amp; CEO at <a href="https://github.com/badzone-hq">Badzone</a> · Computer Scientist · Software Engineer
+Founder &amp; CEO at <a href="https://github.com/badzone-hq">Badzone</a> · Computer Scientist · Software Engineer
 </p>
+
 
 <p align="center">
   I build software, automation, and machine-learning systems, with a focus on quantitative research and modeling for financial markets.
@@ -26,6 +29,9 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/MQL5-5B9BD5?style=for-the-badge" alt="MQL5" />
   <img src="https://img.shields.io/badge/Automation-2EA44F?style=for-the-badge" alt="Automation" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust" />
 </p>
 
 - 🤖 AI, machine learning, and automation
@@ -37,4 +43,9 @@
 
 - [Browse my repositories](https://github.com/ndizeyeyvan?tab=repositories)
 - [Explore Badzone](https://github.com/badzone-hq)
+- [Linkedin](https://www.linkedin.com/in/ndizeyeyvan/)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ndizeyeyvan&amp;style=flat-square&amp;color=blue" alt="Profile views" />
+</p>
 
